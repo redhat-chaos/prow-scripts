@@ -19,8 +19,8 @@ source pod-network-chaos/env.sh
 krn_loc=/home/krkn/kraken
 
 # Substitute config with environment vars defined
-if [[ -z $NAMESPACE ]]; then
-  echo "Requires NAMASPACE parameter to be set, please check"
+if [[ -z "$NAMESPACE" ]]; then
+  echo "Requires NAMESPACE parameter to be set, please check"
   exit 1
 fi
 envsubst < pod-network-chaos/pod_network_scenario.yaml.template > /tmp/pod_network_scenario.yaml
